@@ -1,0 +1,64 @@
+[
+  {
+    "title": "Menstrual Product Expenditure Analysis",
+    "description": "RA work quantifying household cost burdens and policy effects (DiD, IV), building visuals and clean outputs for publication.",
+    "tags": [
+      "Econometrics",
+      "R",
+      "Policy"
+    ],
+    "link": ""
+  },
+  {
+    "title": "Zoning & Historical Covenants \u2014 Economic Impact",
+    "description": "Data cleaning, replication packages, and economic models supporting research on long\u2011term effects of racial covenants.",
+    "tags": [
+      "Data",
+      "Reproducibility",
+      "Policy"
+    ],
+    "link": ""
+  },
+  {
+    "title": "Public Sentiment & Renewable Adoption",
+    "description": "Integrated climate, Twitter, and energy datasets (1,048,576 obs); regression + ML + GIS to explore investment signals.",
+    "tags": [
+      "ML",
+      "GIS",
+      "Python",
+      "SQL"
+    ],
+    "link": ""
+  },
+  {
+    "title": "Optimal Portfolio Allocation",
+    "description": "Mean\u2011variance optimization on TSX equities; computed covariances, Sharpe ratios, and efficient portfolios under constraints.",
+    "tags": [
+      "Finance",
+      "R",
+      "Python"
+    ],
+    "link": ""
+  },
+  {
+    "title": "Methods of Data Analysis",
+    "description": "End\u2011to\u2011end linear regression project with feature selection, CV, diagnostics, and a fully reproducible report in R.",
+    "tags": [
+      "R",
+      "Regression",
+      "Reproducibility"
+    ],
+    "link": ""
+  },
+  {
+    "title": "Data Visualization Projects",
+    "description": "Static/interactive visuals in ggplot2, Tableau, D3; emphasis on clear encodings, validation (p\u2011values, F\u2011tests), and polish.",
+    "tags": [
+      "Visualization",
+      "R",
+      "Tableau",
+      "D3"
+    ],
+    "link": ""
+  }
+]
